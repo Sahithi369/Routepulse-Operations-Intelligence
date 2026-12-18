@@ -227,3 +227,9 @@ data/raw/
 data/processed/
 *.duckdb
 *.duckdb.wal
+
+# Generated reports containing dataset-derived results
+reports/*.xlsx
+reports/*.csv
+reports/*.pdf
+reports/*.html
